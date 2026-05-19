@@ -1,0 +1,23 @@
+Create a modern and visually appealing presentation slide design for a project titled 
+"AI Website Copy Generator for Local Businesses".
+
+Design requirements:
+- Background: Dark blue gradient with subtle texture
+- Add creative elements like light bulb icons and pins
+- Title at top: "Task 1"
+- Main heading: "AI Website Copy Generator for Local Businesses"
+- Center container with yellow border and white inner box
+- Include sections:
+   1. Tools: ChatGPT, Claude, Gemini, Lovable, Framer AI, Google Docs, MS Word, GitHub
+   2. Skills Gained: Prompt engineering, website copywriting, conversion messaging, client understanding
+   3. Key Features:
+       - Generate homepage copy
+       - Create service page descriptions
+       - Write CTA sections
+       - Adapt tone for businesses
+       - Ensure simple and persuasive content
+   4. Deliverable:
+       - Complete AI-generated website copy set
+- Add a "Full Task Details" button at bottom
+- Use modern fonts, clean layout, and vibrant colors (yellow, blue, white)
+- Make it suitable for Canva or presentation slides
